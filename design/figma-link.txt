@@ -1,0 +1,13 @@
+Link Figma/Canva của nhóm: <dán link vào đây trước 07/12/2026>
+
+Cấu trúc file thiết kế cần có:
+1. Cover + thành viên
+2. Design token: bảng màu (đối chiếu :root trong css/style.css), typography, khoảng cách
+3. Sơ đồ trang (site map) cho 4 vai trò
+4. Luồng người dùng chính: đăng ký -> học -> nộp bài -> giảng viên chấm -> xem phản hồi
+5. Wireframe 16 màn hình bắt buộc (khung xám)
+6. Mockup desktop 16 màn hình
+7. Bản mobile cho 4 màn phức tạp: student-graph, student-market-sim, teacher-sim-build, admin-user-management
+8. Bộ trạng thái mẫu: loading, rỗng, lỗi, vô hiệu hoá, đang chờ, bị từ chối, hoàn thành, lưu trữ
+
+Khi xuất ảnh để đưa vào báo cáo, lưu vào design/mockups/<tên-trang>-<desktop|mobile>.png

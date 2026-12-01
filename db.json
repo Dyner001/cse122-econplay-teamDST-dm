@@ -1,0 +1,840 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Pham Quan Tri",
+      "email": "admin@econplay.edu.vn",
+      "role": "admin",
+      "class": null,
+      "status": "active",
+      "avgScore": 0,
+      "createdAt": "2026-01-08T02:10:00.000Z",
+      "updatedAt": "2026-11-20T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Le Minh Anh",
+      "email": "minhanh@econplay.edu.vn",
+      "role": "teacher",
+      "class": "KT01",
+      "status": "active",
+      "avgScore": 0,
+      "createdAt": "2026-01-10T03:00:00.000Z",
+      "updatedAt": "2026-10-02T07:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Nguyen Thi Thu Ha",
+      "email": "thuha@econplay.edu.vn",
+      "role": "teacher",
+      "class": "KT02",
+      "status": "active",
+      "avgScore": 0,
+      "createdAt": "2026-02-01T08:15:00.000Z",
+      "updatedAt": "2026-11-11T04:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Tran Van Khoa",
+      "email": "khoa.tv@student.edu.vn",
+      "role": "student",
+      "class": "KT01",
+      "status": "active",
+      "avgScore": 7.6,
+      "createdAt": "2026-09-05T01:20:00.000Z",
+      "updatedAt": "2026-11-28T10:05:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Do Thi Mai",
+      "email": "mai.dt@student.edu.vn",
+      "role": "student",
+      "class": "KT01",
+      "status": "active",
+      "avgScore": 8.4,
+      "createdAt": "2026-09-05T01:24:00.000Z",
+      "updatedAt": "2026-11-27T13:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Hoang Gia Bao",
+      "email": "bao.hg@student.edu.vn",
+      "role": "student",
+      "class": "KT01",
+      "status": "active",
+      "avgScore": 5.9,
+      "createdAt": "2026-09-06T02:00:00.000Z",
+      "updatedAt": "2026-11-26T08:20:00.000Z"
+    },
+    {
+      "id": 7,
+      "name": "Vu Ngoc Lan",
+      "email": "lan.vn@student.edu.vn",
+      "role": "student",
+      "class": "KT02",
+      "status": "pending",
+      "avgScore": 0,
+      "createdAt": "2026-11-29T09:10:00.000Z",
+      "updatedAt": "2026-11-29T09:10:00.000Z"
+    },
+    {
+      "id": 8,
+      "name": "Bui Duc Huy",
+      "email": "huy.bd@student.edu.vn",
+      "role": "student",
+      "class": "KT02",
+      "status": "disabled",
+      "avgScore": 4.2,
+      "createdAt": "2026-09-07T06:30:00.000Z",
+      "updatedAt": "2026-11-15T02:00:00.000Z"
+    }
+  ],
+
+  "topics": [
+    {
+      "id": 1,
+      "name": "Cung - cầu và cân bằng thị trường",
+      "type": "micro",
+      "description": "Đường cung, đường cầu, điểm cân bằng, sự dịch chuyển và tác động của chính sách giá.",
+      "order": 1,
+      "status": "published",
+      "createdAt": "2026-08-20T02:00:00.000Z",
+      "updatedAt": "2026-11-02T03:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Độ co giãn của cầu",
+      "type": "micro",
+      "description": "Co giãn theo giá, theo thu nhập và ứng dụng trong định giá của doanh nghiệp.",
+      "order": 2,
+      "status": "published",
+      "createdAt": "2026-08-20T02:10:00.000Z",
+      "updatedAt": "2026-10-18T05:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Chi phí sản xuất và tối đa hóa lợi nhuận",
+      "type": "micro",
+      "description": "Chi phí cận biên, doanh thu cận biên và điều kiện MR = MC.",
+      "order": 3,
+      "status": "published",
+      "createdAt": "2026-08-22T01:40:00.000Z",
+      "updatedAt": "2026-10-30T08:25:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Thị trường độc quyền",
+      "type": "micro",
+      "description": "Sức mạnh thị trường, mất không xã hội và so sánh với thị trường cạnh tranh.",
+      "order": 4,
+      "status": "draft",
+      "createdAt": "2026-10-12T07:00:00.000Z",
+      "updatedAt": "2026-11-13T09:35:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Tổng cung, tổng cầu và GDP",
+      "type": "macro",
+      "description": "Các thành phần tổng cầu, cách tính GDP và cân bằng vĩ mô.",
+      "order": 5,
+      "status": "published",
+      "createdAt": "2026-09-01T02:30:00.000Z",
+      "updatedAt": "2026-11-05T06:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Chính sách tiền tệ và lạm phát",
+      "type": "macro",
+      "description": "Công cụ của ngân hàng trung ương, quan hệ giữa cung tiền và lạm phát.",
+      "order": 6,
+      "status": "archived",
+      "createdAt": "2026-07-15T03:20:00.000Z",
+      "updatedAt": "2026-09-28T10:00:00.000Z"
+    }
+  ],
+
+  "concepts": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "name": "Điểm cân bằng thị trường",
+      "formula": "Qd = Qs",
+      "example": "Với Qd = 100 - 2P và Qs = -20 + 3P, cân bằng tại P* = 24 và Q* = 52.",
+      "explanation": "Tại mức giá cân bằng, lượng người mua muốn mua đúng bằng lượng người bán muốn bán, thị trường không còn áp lực tăng hay giảm giá.",
+      "order": 1,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-21T02:00:00.000Z",
+      "updatedAt": "2026-10-20T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "topicId": 1,
+      "name": "Dịch chuyển đường cầu",
+      "formula": "Qd' = Qd + delta",
+      "example": "Thu nhập tăng làm đường cầu dịch sang phải, giá và lượng cân bằng đều tăng.",
+      "explanation": "Dịch chuyển xảy ra khi yếu tố khác ngoài giá thay đổi: thu nhập, giá hàng hóa liên quan, thị hiếu, kỳ vọng.",
+      "order": 2,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-21T02:20:00.000Z",
+      "updatedAt": "2026-10-20T02:20:00.000Z"
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "name": "Dịch chuyển đường cung",
+      "formula": "Qs' = Qs + delta",
+      "example": "Chi phí đầu vào giảm làm đường cung dịch sang phải, giá cân bằng giảm, lượng tăng.",
+      "explanation": "Cung thay đổi khi chi phí sản xuất, công nghệ, số lượng người bán hoặc chính sách thuế thay đổi.",
+      "order": 3,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-21T02:40:00.000Z",
+      "updatedAt": "2026-10-20T02:40:00.000Z"
+    },
+    {
+      "id": 4,
+      "topicId": 2,
+      "name": "Độ co giãn của cầu theo giá",
+      "formula": "Ed = (dQ / Q) / (dP / P) = (dQ/dP) x (P/Q)",
+      "example": "Với Qd = 100 - 2P tại P = 10, Q = 80, ta có Ed = -2 x (10/80) = -0,25 (cầu kém co giãn).",
+      "explanation": "|Ed| < 1 là cầu kém co giãn, |Ed| > 1 là cầu co giãn mạnh, |Ed| = 1 là co giãn đơn vị.",
+      "order": 1,
+      "status": "published",
+      "createdBy": 3,
+      "createdAt": "2026-09-02T03:00:00.000Z",
+      "updatedAt": "2026-10-12T03:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "topicId": 3,
+      "name": "Chi phí cận biên",
+      "formula": "MC = delta TC / delta Q",
+      "example": "Với TC = Q^2 + 10Q + 50, ta có MC = 2Q + 10.",
+      "explanation": "Chi phí cận biên là chi phí tăng thêm khi sản xuất thêm một đơn vị sản phẩm, quyết định quy mô sản xuất tối ưu.",
+      "order": 1,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-10T01:30:00.000Z",
+      "updatedAt": "2026-10-25T01:30:00.000Z"
+    },
+    {
+      "id": 6,
+      "topicId": 3,
+      "name": "Điều kiện tối đa hóa lợi nhuận",
+      "formula": "MR = MC",
+      "example": "Nếu P = 60 và MC = 2Q + 10 thì sản lượng tối ưu là Q = 25.",
+      "explanation": "Doanh nghiệp nên sản xuất đến khi doanh thu cận biên bằng chi phí cận biên; vượt mức đó lợi nhuận giảm.",
+      "order": 2,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-10T01:50:00.000Z",
+      "updatedAt": "2026-10-25T01:50:00.000Z"
+    },
+    {
+      "id": 7,
+      "topicId": 5,
+      "name": "GDP theo phương pháp chi tiêu",
+      "formula": "GDP = C + I + G + NX",
+      "example": "C = 400, I = 150, G = 200, NX = -50 thì GDP = 700.",
+      "explanation": "Tổng sản phẩm quốc nội bằng tổng chi tiêu của hộ gia đình, doanh nghiệp, chính phủ và xuất khẩu ròng.",
+      "order": 1,
+      "status": "published",
+      "createdBy": 3,
+      "createdAt": "2026-09-15T02:10:00.000Z",
+      "updatedAt": "2026-11-01T02:10:00.000Z"
+    },
+    {
+      "id": 8,
+      "topicId": 6,
+      "name": "Quan hệ cung tiền và lạm phát",
+      "formula": "MV = PY",
+      "example": "Cung tiền tăng 10% với tốc độ lưu thông không đổi có thể đẩy mức giá tăng gần 10% trong dài hạn.",
+      "explanation": "Phương trình số lượng tiền tệ cho thấy quan hệ dài hạn giữa cung tiền, sản lượng thực và mức giá.",
+      "order": 1,
+      "status": "archived",
+      "createdBy": 3,
+      "createdAt": "2026-08-05T05:00:00.000Z",
+      "updatedAt": "2026-09-28T10:00:00.000Z"
+    }
+  ],
+
+  "graphs": [
+    {
+      "id": 1,
+      "conceptId": 1,
+      "topicId": 1,
+      "name": "Cung - cầu cơ bản",
+      "type": "supply-demand",
+      "unit": { "price": "nghìn đồng", "quantity": "sản phẩm" },
+      "params": { "a": 100, "b": -2, "c": -20, "d": 3 },
+      "note": "Qd = a + b*P, Qs = c + d*P. Dùng làm đồ thị gốc cho mọi mô phỏng chính sách.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-22T02:00:00.000Z",
+      "updatedAt": "2026-10-05T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "conceptId": 2,
+      "topicId": 1,
+      "name": "Cầu dịch phải do thu nhập tăng",
+      "type": "supply-demand",
+      "unit": { "price": "nghìn đồng", "quantity": "sản phẩm" },
+      "params": { "a": 120, "b": -2, "c": -20, "d": 3 },
+      "note": "Hệ số chặn a tăng từ 100 lên 120, mô phỏng cầu dịch sang phải.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-22T02:15:00.000Z",
+      "updatedAt": "2026-10-05T02:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "conceptId": 3,
+      "topicId": 1,
+      "name": "Cung dịch phải do công nghệ tốt hơn",
+      "type": "supply-demand",
+      "unit": { "price": "nghìn đồng", "quantity": "sản phẩm" },
+      "params": { "a": 100, "b": -2, "c": 0, "d": 3 },
+      "note": "Hệ số chặn c tăng từ -20 lên 0, mô phỏng cung dịch sang phải.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-22T02:30:00.000Z",
+      "updatedAt": "2026-10-05T02:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "conceptId": 5,
+      "topicId": 3,
+      "name": "Chi phí cận biên tuyến tính",
+      "type": "cost-curve",
+      "unit": { "price": "nghìn đồng", "quantity": "sản phẩm" },
+      "params": { "mcIntercept": 10, "mcSlope": 2 },
+      "note": "MC = 10 + 2Q, dùng cho bài tối đa hóa lợi nhuận.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-11T03:00:00.000Z",
+      "updatedAt": "2026-10-25T03:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "conceptId": 6,
+      "topicId": 3,
+      "name": "Doanh thu cận biên và chi phí cận biên",
+      "type": "supply-demand",
+      "unit": { "price": "nghìn đồng", "quantity": "sản phẩm" },
+      "params": { "a": 60, "b": -1, "c": 10, "d": 2 },
+      "note": "Cắt nhau tại Q = 16,67; dùng để minh họa MR = MC khi MR giảm dần.",
+      "status": "draft",
+      "createdBy": 2,
+      "createdAt": "2026-10-26T02:40:00.000Z",
+      "updatedAt": "2026-10-26T02:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "conceptId": 7,
+      "topicId": 5,
+      "name": "Tổng cầu theo mức giá",
+      "type": "aggregate-demand",
+      "unit": { "price": "chỉ số giá", "quantity": "nghìn tỷ đồng" },
+      "params": { "a": 900, "b": -4, "c": 300, "d": 2 },
+      "note": "Minh họa đường tổng cầu dốc xuống và tổng cung ngắn hạn dốc lên.",
+      "status": "published",
+      "createdBy": 3,
+      "createdAt": "2026-09-16T02:00:00.000Z",
+      "updatedAt": "2026-11-01T02:00:00.000Z"
+    }
+  ],
+
+  "simulations": [
+    {
+      "id": 1,
+      "graphId": 1,
+      "name": "Đánh thuế 5 nghìn đồng mỗi sản phẩm",
+      "policy": "tax",
+      "value": 5,
+      "unit": "nghìn đồng/sản phẩm",
+      "note": "Thuế đánh vào người bán làm đường cung dịch lên trên; giá người mua trả tăng, lượng cân bằng giảm.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-25T02:00:00.000Z",
+      "updatedAt": "2026-10-08T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "graphId": 1,
+      "name": "Trợ cấp 5 nghìn đồng mỗi sản phẩm",
+      "policy": "subsidy",
+      "value": 5,
+      "unit": "nghìn đồng/sản phẩm",
+      "note": "Trợ cấp làm đường cung dịch xuống dưới; giá người mua giảm, lượng cân bằng tăng.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-25T02:20:00.000Z",
+      "updatedAt": "2026-10-08T02:20:00.000Z"
+    },
+    {
+      "id": 3,
+      "graphId": 1,
+      "name": "Giá trần 15 nghìn đồng",
+      "policy": "priceCeiling",
+      "value": 15,
+      "unit": "nghìn đồng",
+      "note": "Giá trần thấp hơn giá cân bằng 24 gây thiếu hụt hàng hóa trên thị trường.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-25T02:40:00.000Z",
+      "updatedAt": "2026-10-08T02:40:00.000Z"
+    },
+    {
+      "id": 4,
+      "graphId": 1,
+      "name": "Giá sàn 30 nghìn đồng",
+      "policy": "priceFloor",
+      "value": 30,
+      "unit": "nghìn đồng",
+      "note": "Giá sàn cao hơn giá cân bằng tạo dư thừa hàng hóa, thường gắn với trợ giá nông sản.",
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-25T03:00:00.000Z",
+      "updatedAt": "2026-10-08T03:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "graphId": 2,
+      "name": "Cú sốc thu nhập kết hợp giá trần",
+      "policy": "priceCeiling",
+      "value": 25,
+      "unit": "nghìn đồng",
+      "note": "Cầu đã dịch phải nên mức giá trần 25 tạo thiếu hụt lớn hơn so với đồ thị gốc.",
+      "status": "draft",
+      "createdBy": 2,
+      "createdAt": "2026-11-14T02:00:00.000Z",
+      "updatedAt": "2026-11-14T02:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "graphId": 1,
+      "name": "Thuế 5 và trợ cấp 5 song song",
+      "policy": "tax",
+      "value": 5,
+      "unit": "nghìn đồng/sản phẩm",
+      "note": "Bài so sánh: hai chính sách đối xứng tác động ngược chiều lên giá và lượng.",
+      "status": "archived",
+      "createdBy": 3,
+      "createdAt": "2026-09-01T04:00:00.000Z",
+      "updatedAt": "2026-10-20T04:00:00.000Z"
+    }
+  ],
+
+  "exercises": [
+    {
+      "id": 1,
+      "topicId": 1,
+      "conceptId": 1,
+      "title": "Tìm điểm cân bằng",
+      "type": "numeric",
+      "difficulty": "easy",
+      "points": 10,
+      "question": "Cho hàm cầu Qd = 100 - 2P và hàm cung Qs = -20 + 3P. Hãy tìm giá cân bằng P* và lượng cân bằng Q*.",
+      "answerText": "P* = 24, Q* = 52",
+      "answerFields": [
+        { "key": "pStar", "label": "Giá cân bằng P*", "value": 24, "unit": "nghìn đồng", "tolerance": 0.5 },
+        { "key": "qStar", "label": "Lượng cân bằng Q*", "value": 52, "unit": "sản phẩm", "tolerance": 1 }
+      ],
+      "steps": [
+        "Điều kiện cân bằng: Qd = Qs.",
+        "100 - 2P = -20 + 3P.",
+        "Chuyển vế: 120 = 5P, suy ra P* = 24.",
+        "Thay P* vào hàm cầu: Q* = 100 - 2 x 24 = 52.",
+        "Kết luận: thị trường cân bằng tại giá 24 và lượng 52."
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-26T02:00:00.000Z",
+      "updatedAt": "2026-10-10T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "topicId": 2,
+      "conceptId": 4,
+      "title": "Tính độ co giãn của cầu theo giá",
+      "type": "numeric",
+      "difficulty": "medium",
+      "points": 10,
+      "question": "Cho Qd = 100 - 2P. Tính độ co giãn của cầu theo giá tại mức giá P = 10 và cho biết cầu co giãn mạnh hay yếu.",
+      "answerText": "Ed = -0,25; cầu kém co giãn",
+      "answerFields": [
+        { "key": "ed", "label": "Ed tại P = 10", "value": -0.25, "unit": "hệ số", "tolerance": 0.02 }
+      ],
+      "steps": [
+        "Tại P = 10, lượng cầu Q = 100 - 2 x 10 = 80.",
+        "Đạo hàm dQ/dP = -2.",
+        "Ed = (dQ/dP) x (P/Q) = -2 x (10/80) = -0,25.",
+        "Lưu ý: hệ số góc của hàm tuyến tính không đổi nhưng Ed vẫn thay đổi theo từng điểm trên đường cầu.",
+        "|Ed| = 0,25 < 1 nên cầu kém co giãn tại mức giá này."
+      ],
+      "status": "published",
+      "createdBy": 3,
+      "createdAt": "2026-09-03T02:30:00.000Z",
+      "updatedAt": "2026-10-14T02:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "topicId": 1,
+      "conceptId": 1,
+      "title": "Cân bằng sau khi đánh thuế",
+      "type": "numeric",
+      "difficulty": "hard",
+      "points": 15,
+      "question": "Cho Qd = 100 - 2P và Qs = -20 + 3P. Chính phủ đánh thuế t = 5 nghìn đồng mỗi sản phẩm vào người bán. Tìm giá người mua trả và lượng cân bằng mới.",
+      "answerText": "P* = 27, Q* = 46",
+      "answerFields": [
+        { "key": "pBuyer", "label": "Giá người mua trả", "value": 27, "unit": "nghìn đồng", "tolerance": 0.5 },
+        { "key": "qNew", "label": "Lượng cân bằng mới", "value": 46, "unit": "sản phẩm", "tolerance": 1 }
+      ],
+      "steps": [
+        "Thuế vào người bán làm giá thực nhận giảm còn P - 5.",
+        "Hàm cung mới: Qs = -20 + 3(P - 5) = 3P - 35.",
+        "Cân bằng: 100 - 2P = 3P - 35.",
+        "Suy ra 135 = 5P nên P* = 27 (giá người mua trả).",
+        "Lượng cân bằng: Q* = 100 - 2 x 27 = 46.",
+        "Người bán thực nhận 27 - 5 = 22 nghìn đồng."
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-27T02:00:00.000Z",
+      "updatedAt": "2026-10-10T02:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "topicId": 3,
+      "conceptId": 5,
+      "title": "Chi phí cận biên tại một mức sản lượng",
+      "type": "numeric",
+      "difficulty": "easy",
+      "points": 10,
+      "question": "Hàm tổng chi phí TC = Q^2 + 10Q + 50. Tính chi phí cận biên MC tại Q = 20.",
+      "answerText": "MC = 50",
+      "answerFields": [
+        { "key": "mc", "label": "Chi phí cận biên MC", "value": 50, "unit": "nghìn đồng", "tolerance": 1 }
+      ],
+      "steps": [
+        "Lấy đạo hàm của TC theo Q: MC = 2Q + 10.",
+        "Thay Q = 20: MC = 2 x 20 + 10 = 50.",
+        "Vậy sản phẩm thứ 20 có chi phí tăng thêm 50 nghìn đồng."
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-12T02:00:00.000Z",
+      "updatedAt": "2026-10-26T02:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "topicId": 3,
+      "conceptId": 6,
+      "title": "Sản lượng tối đa hóa lợi nhuận",
+      "type": "numeric",
+      "difficulty": "medium",
+      "points": 10,
+      "question": "Doanh nghiệp cạnh tranh hoàn hảo có giá thị trường P = 60 và MC = 2Q + 10. Tìm sản lượng tối đa hóa lợi nhuận.",
+      "answerText": "Q = 25",
+      "answerFields": [
+        { "key": "qOpt", "label": "Sản lượng tối ưu Q", "value": 25, "unit": "sản phẩm", "tolerance": 1 }
+      ],
+      "steps": [
+        "Với doanh nghiệp cạnh tranh hoàn hảo: MR = P = 60.",
+        "Điều kiện tối đa hóa lợi nhuận: MR = MC.",
+        "60 = 2Q + 10.",
+        "Suy ra 2Q = 50, Q = 25."
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-12T02:20:00.000Z",
+      "updatedAt": "2026-10-26T02:20:00.000Z"
+    },
+    {
+      "id": 6,
+      "topicId": 5,
+      "conceptId": 7,
+      "title": "Tính GDP theo phương pháp chi tiêu",
+      "type": "numeric",
+      "difficulty": "easy",
+      "points": 10,
+      "question": "Cho C = 400, I = 150, G = 200, NX = -50 (đơn vị nghìn tỷ đồng). Tính GDP.",
+      "answerText": "GDP = 700",
+      "answerFields": [
+        { "key": "gdp", "label": "GDP", "value": 700, "unit": "nghìn tỷ đồng", "tolerance": 1 }
+      ],
+      "steps": [
+        "Công thức: GDP = C + I + G + NX.",
+        "Thay số: 400 + 150 + 200 + (-50).",
+        "Kết quả: GDP = 700 nghìn tỷ đồng."
+      ],
+      "status": "published",
+      "createdBy": 3,
+      "createdAt": "2026-09-17T02:00:00.000Z",
+      "updatedAt": "2026-11-02T02:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "topicId": 1,
+      "conceptId": 1,
+      "title": "Thiếu hụt do giá trần",
+      "type": "numeric",
+      "difficulty": "medium",
+      "points": 10,
+      "question": "Cho Qd = 100 - 2P và Qs = -20 + 3P. Chính phủ áp giá trần P = 18. Tính mức thiếu hụt hàng hóa.",
+      "answerText": "Thiếu hụt 30 sản phẩm",
+      "answerFields": [
+        { "key": "shortage", "label": "Mức thiếu hụt", "value": 30, "unit": "sản phẩm", "tolerance": 1 }
+      ],
+      "steps": [
+        "Tại P = 18, lượng cầu Qd = 100 - 36 = 64.",
+        "Tại P = 18, lượng cung Qs = -20 + 54 = 34.",
+        "Thiếu hụt = Qd - Qs = 64 - 34 = 30 sản phẩm."
+      ],
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-08-28T02:00:00.000Z",
+      "updatedAt": "2026-10-10T02:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "topicId": 1,
+      "conceptId": 3,
+      "title": "Cân bằng sau khi trợ cấp",
+      "type": "numeric",
+      "difficulty": "hard",
+      "points": 15,
+      "question": "Cho Qd = 100 - 2P và Qs = -20 + 3P. Chính phủ trợ cấp s = 5 nghìn đồng mỗi sản phẩm cho người bán. Tìm giá người mua trả và lượng cân bằng mới.",
+      "answerText": "P* = 21, Q* = 58",
+      "answerFields": [
+        { "key": "pBuyer", "label": "Giá người mua trả", "value": 21, "unit": "nghìn đồng", "tolerance": 0.5 },
+        { "key": "qNew", "label": "Lượng cân bằng mới", "value": 58, "unit": "sản phẩm", "tolerance": 1 }
+      ],
+      "steps": [
+        "Trợ cấp vào người bán làm giá thực nhận là P + 5.",
+        "Hàm cung mới: Qs = -20 + 3(P + 5) = 3P - 5.",
+        "Cân bằng: 100 - 2P = 3P - 5.",
+        "Suy ra 105 = 5P nên P* = 21 (giá người mua trả).",
+        "Lượng cân bằng: Q* = 100 - 2 x 21 = 58.",
+        "Người bán thực nhận 21 + 5 = 26 nghìn đồng."
+      ],
+      "status": "draft",
+      "createdBy": 3,
+      "createdAt": "2026-11-08T02:00:00.000Z",
+      "updatedAt": "2026-11-18T02:00:00.000Z"
+    }
+  ],
+
+  "examSets": [
+    {
+      "id": 1,
+      "title": "Kiểm tra 15 phút - Cung cầu cơ bản",
+      "topicIds": [1],
+      "exerciseIds": [1, 7],
+      "durationMin": 15,
+      "totalPoints": 20,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-09-20T02:00:00.000Z",
+      "updatedAt": "2026-10-15T02:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Kiểm tra 45 phút - Chính sách thị trường",
+      "topicIds": [1, 2],
+      "exerciseIds": [1, 2, 3, 7, 8],
+      "durationMin": 45,
+      "totalPoints": 60,
+      "status": "published",
+      "createdBy": 2,
+      "createdAt": "2026-10-01T02:00:00.000Z",
+      "updatedAt": "2026-11-06T02:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Bài tập cuối chương - Chi phí và lợi nhuận",
+      "topicIds": [3],
+      "exerciseIds": [4, 5],
+      "durationMin": 30,
+      "totalPoints": 20,
+      "status": "draft",
+      "createdBy": 2,
+      "createdAt": "2026-11-21T02:00:00.000Z",
+      "updatedAt": "2026-11-25T02:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Đề ôn tập vĩ mô - GDP",
+      "topicIds": [5],
+      "exerciseIds": [6],
+      "durationMin": 20,
+      "totalPoints": 10,
+      "status": "archived",
+      "createdBy": 3,
+      "createdAt": "2026-09-25T02:00:00.000Z",
+      "updatedAt": "2026-10-30T02:00:00.000Z"
+    }
+  ],
+
+  "submissions": [
+    {
+      "id": 1,
+      "exerciseId": 1,
+      "examSetId": 1,
+      "studentId": 4,
+      "answers": { "pStar": 24, "qStar": 52 },
+      "score": 10,
+      "maxScore": 10,
+      "status": "graded",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 3, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 5, "max": 5 },
+        { "key": "reason", "label": "Lập luận", "score": 2, "max": 2 }
+      ],
+      "feedback": "Lập luận cân bằng rõ ràng, trình bày bước chuyển vế tốt.",
+      "submittedAt": "2026-09-21T03:10:00.000Z",
+      "gradedAt": "2026-09-22T02:00:00.000Z",
+      "gradedBy": 2
+    },
+    {
+      "id": 2,
+      "exerciseId": 1,
+      "examSetId": 1,
+      "studentId": 5,
+      "answers": { "pStar": 24, "qStar": 50 },
+      "score": 8,
+      "maxScore": 10,
+      "status": "graded",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 3, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 3, "max": 5 },
+        { "key": "reason", "label": "Lập luận", "score": 2, "max": 2 }
+      ],
+      "feedback": "Giá cân bằng đúng, lượng cân bằng thay P vào hàm cung nên sai số. Xem lại bước thế P vào Qd.",
+      "submittedAt": "2026-09-21T03:25:00.000Z",
+      "gradedAt": "2026-09-22T02:10:00.000Z",
+      "gradedBy": 2
+    },
+    {
+      "id": 3,
+      "exerciseId": 3,
+      "examSetId": 2,
+      "studentId": 6,
+      "answers": { "pBuyer": 26, "qNew": 46 },
+      "score": 9,
+      "maxScore": 15,
+      "status": "graded",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 2, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 4, "max": 7 },
+        { "key": "reason", "label": "Lập luận", "score": 3, "max": 5 }
+      ],
+      "feedback": "Lượng cân bằng đúng nhưng nhầm giá người mua và giá người bán. Đọc lại quy tắc chuyển thuế vào hàm cung.",
+      "submittedAt": "2026-11-07T04:00:00.000Z",
+      "gradedAt": "2026-11-08T02:30:00.000Z",
+      "gradedBy": 2
+    },
+    {
+      "id": 4,
+      "exerciseId": 7,
+      "examSetId": 2,
+      "studentId": 4,
+      "answers": { "shortage": 30 },
+      "score": 10,
+      "maxScore": 10,
+      "status": "graded",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 3, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 5, "max": 5 },
+        { "key": "reason", "label": "Lập luận", "score": 2, "max": 2 }
+      ],
+      "feedback": "Tính đúng lượng cầu và lượng cung tại giá trần.",
+      "submittedAt": "2026-11-07T04:20:00.000Z",
+      "gradedAt": "2026-11-08T02:35:00.000Z",
+      "gradedBy": 2
+    },
+    {
+      "id": 5,
+      "exerciseId": 5,
+      "examSetId": null,
+      "studentId": 5,
+      "answers": { "qOpt": 25 },
+      "score": 10,
+      "maxScore": 10,
+      "status": "graded",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 3, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 5, "max": 5 },
+        { "key": "reason", "label": "Lập luận", "score": 2, "max": 2 }
+      ],
+      "feedback": "Áp dụng MR = MC chính xác.",
+      "submittedAt": "2026-11-20T09:00:00.000Z",
+      "gradedAt": "2026-11-21T02:00:00.000Z",
+      "gradedBy": 2
+    },
+    {
+      "id": 6,
+      "exerciseId": 6,
+      "examSetId": null,
+      "studentId": 6,
+      "answers": { "gdp": 700 },
+      "score": null,
+      "maxScore": 10,
+      "status": "pending",
+      "criteria": [],
+      "feedback": "",
+      "submittedAt": "2026-11-29T03:40:00.000Z",
+      "gradedAt": null,
+      "gradedBy": null
+    },
+    {
+      "id": 7,
+      "exerciseId": 2,
+      "examSetId": 2,
+      "studentId": 6,
+      "answers": { "ed": -0.25 },
+      "score": null,
+      "maxScore": 10,
+      "status": "pending",
+      "criteria": [],
+      "feedback": "",
+      "submittedAt": "2026-11-29T03:55:00.000Z",
+      "gradedAt": null,
+      "gradedBy": null
+    },
+    {
+      "id": 8,
+      "exerciseId": 4,
+      "examSetId": 3,
+      "studentId": 4,
+      "answers": { "mc": 49 },
+      "score": 6,
+      "maxScore": 10,
+      "status": "returned",
+      "criteria": [
+        { "key": "graph", "label": "Nhận diện đồ thị", "score": 2, "max": 3 },
+        { "key": "calc", "label": "Tính toán", "score": 2, "max": 5 },
+        { "key": "reason", "label": "Lập luận", "score": 2, "max": 2 }
+      ],
+      "feedback": "Đạo hàm đúng nhưng thay số nhầm. Làm lại bài và nộp lần hai.",
+      "submittedAt": "2026-11-24T02:00:00.000Z",
+      "gradedAt": "2026-11-25T03:00:00.000Z",
+      "gradedBy": 3
+    }
+  ],
+
+  "progressLogs": [
+    { "id": 1, "studentId": 4, "action": "view_graph", "refType": "graph", "refId": 1, "durationSec": 420, "createdAt": "2026-11-25T02:10:00.000Z" },
+    { "id": 2, "studentId": 4, "action": "run_simulation", "refType": "simulation", "refId": 3, "durationSec": 260, "createdAt": "2026-11-25T02:20:00.000Z" },
+    { "id": 3, "studentId": 5, "action": "view_graph", "refType": "graph", "refId": 2, "durationSec": 380, "createdAt": "2026-11-26T01:30:00.000Z" },
+    { "id": 4, "studentId": 5, "action": "submit_exercise", "refType": "exercise", "refId": 5, "durationSec": 900, "createdAt": "2026-11-26T02:00:00.000Z" },
+    { "id": 5, "studentId": 6, "action": "run_simulation", "refType": "simulation", "refId": 1, "durationSec": 610, "createdAt": "2026-11-27T03:15:00.000Z" },
+    { "id": 6, "studentId": 6, "action": "submit_exercise", "refType": "exercise", "refId": 6, "durationSec": 300, "createdAt": "2026-11-29T03:40:00.000Z" },
+    { "id": 7, "studentId": 4, "action": "submit_exercise", "refType": "exercise", "refId": 4, "durationSec": 240, "createdAt": "2026-11-24T02:00:00.000Z" },
+    { "id": 8, "studentId": 5, "action": "view_graph", "refType": "graph", "refId": 6, "durationSec": 300, "createdAt": "2026-11-28T07:45:00.000Z" }
+  ]
+}
