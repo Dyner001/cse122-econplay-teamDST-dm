@@ -9,7 +9,7 @@ Giảng viên dựng học liệu trực quan (đồ thị cung - cầu, mô ph�
 | | Họ tên | Mã sinh viên | Vai trò sản phẩm |
 |---|---|---|---|
 | SV1 | | | Khách + Sinh viên |
-| SV2 | | | Giảng viên |
+| SV2 | Đ Đ D | 2551261014 | Giảng viên |
 | SV3 | | | Quản trị viên + tích hợp |
 
 Repo: `cse122-econplay-teamXX`
